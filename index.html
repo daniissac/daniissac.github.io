@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Dani Issac works across network engineering, observability, technical demonstrations, and learning design.">
+  <meta name="description" content="Dani Issac works across network engineering, observability, technical demonstrations, learning design, and open-source networking tools.">
   <link rel="canonical" href="https://daniissac.com/">
   <link rel="icon" href="/favicon.svg?v=2">
   <meta property="og:title" content="Dani Issac — Network engineering and technical education">
@@ -11,7 +11,7 @@
   <meta property="og:image" content="https://daniissac.com/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <title>Dani Issac — Network engineering and technical education</title>
-  <link rel="stylesheet" href="/styles.css?v=5">
+  <link rel="stylesheet" href="/styles.css?v=6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -22,11 +22,12 @@
       <span>Dani Issac</span>
     </a>
     <nav aria-label="Primary navigation">
+      <a href="https://github.com/daniissac">GitHub ↗</a>
       <a href="https://www.linkedin.com/in/daniissac">LinkedIn ↗</a>
     </nav>
   </header>
 
-  <main class="shell" id="main">
+  <main class="shell" id="main" tabindex="-1">
     <section class="intro">
       <p class="kicker">Network engineering · Observability · Technical education</p>
       <h1>Dani Issac</h1>
@@ -43,10 +44,48 @@
       </article>
     </section>
 
+    <section id="tools" aria-labelledby="tools-title">
+      <h2 id="tools-title">Open-source tools</h2>
+      <article>
+        <p class="meta">Packet analysis · MCP</p>
+        <h3>FrameCite</h3>
+        <p>Local PCAP troubleshooting that returns bounded facts and packet-level citations, without exposing payload bytes or requiring Wireshark.</p>
+        <p class="project-links">
+          <a class="project-link" href="https://github.com/daniissac/framecite" aria-label="FrameCite on GitHub">GitHub ↗</a>
+          <a class="project-link" href="https://pypi.org/project/framecite/" aria-label="FrameCite on PyPI">PyPI ↗</a>
+        </p>
+      </article>
+      <article>
+        <p class="meta">Configuration comparison</p>
+        <h3>ConfigDiff</h3>
+        <p>Structure-aware comparison of JSON, YAML, TOML, and INI, so formatting noise does not hide the values that actually changed.</p>
+        <p class="project-links">
+          <a class="project-link" href="https://github.com/daniissac/configdiff" aria-label="ConfigDiff on GitHub">GitHub ↗</a>
+          <a class="project-link" href="https://pypi.org/project/configdiff/" aria-label="ConfigDiff on PyPI">PyPI ↗</a>
+        </p>
+      </article>
+      <article>
+        <p class="meta">Lab topology translation</p>
+        <h3>cml2gns</h3>
+        <p>Convert Cisco Modeling Labs and VIRL topologies into GNS3 projects, with validation, comparison, and server-backed deployment.</p>
+        <p class="project-links">
+          <a class="project-link" href="https://github.com/daniissac/cml2gns" aria-label="cml2gns on GitHub">GitHub ↗</a>
+          <a class="project-link" href="https://pypi.org/project/cml2gns/" aria-label="cml2gns on PyPI">PyPI ↗</a>
+        </p>
+      </article>
+    </section>
+
     <section id="about" aria-labelledby="about-title">
       <h2 id="about-title">About</h2>
       <p>I have spent seven years at Cisco across enterprise consulting, ThousandEyes network support, observability, and technical learning.</p>
-      <p class="credentials"><a href="https://www.credly.com/badges/8a0e23ca-ca16-4268-a2f0-812fde6e8399/linked_in_profile">CCNP Enterprise</a> · <a href="https://www.credly.com/badges/5587d2f8-f5d9-49fa-be50-d0e97076a578/linked_in_profile">AWS Solutions Architect – Associate</a> · BTech Computer Science</p>
+      <p class="credentials">
+        <a href="https://www.credly.com/badges/8a0e23ca-ca16-4268-a2f0-812fde6e8399/linked_in_profile">CCNP Enterprise</a>
+        <a href="https://www.credly.com/badges/5587d2f8-f5d9-49fa-be50-d0e97076a578/linked_in_profile">AWS Certified Solutions Architect – Associate</a>
+        <a href="https://www.credly.com/badges/d9fce6c9-dee8-4cf5-ab85-44253b9d83d1/linked_in_profile">Cisco DevNet Specialist</a>
+        <a href="https://www.credly.com/badges/96284a1c-8f3f-4820-990d-bb3bc1aa7ce3/linked_in_profile">Cisco Certified AI Technical Practitioner</a>
+        <a href="https://www.credly.com/badges/89b39eb1-9f28-4bf1-a534-ced02593f95d">ThousandEyes Specialist</a>
+        <span>BTech Computer Science</span>
+      </p>
     </section>
   </main>
 
